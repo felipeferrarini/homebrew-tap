@@ -1,6 +1,6 @@
 cask "prpulse" do
-  version "0.16.0"
-  sha256 "555e4ff1f73aab2627c0de61484577443e4536621c5c68b4ad7d03fbab6559da"
+  version "0.16.1"
+  sha256 "42138921708705babc5a112e12f53f2781129817fba5052951e94cdc231ba5cf"
 
   url "https://github.com/felipeferrarini/prpulse/releases/download/v#{version}/PRPulse-#{version}.dmg"
   name "PRPulse"
